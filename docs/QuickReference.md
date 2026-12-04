@@ -13,7 +13,7 @@ The following are the main activities that you will need to do when working on t
   - [Starting an Extension](../CONTRIBUTING.md#starting-an-extension)
   - [Working on Extension Tasks](../CONTRIBUTING.md#working-on-extension-tasks)
     - [Including AI Attributions](./AttributionTrailers.md)
-    - [Logging Copilot Chats](../CONTRIBUTING.md#log-copilot-chat)
+    <!-- - [Logging Copilot Chats](../CONTRIBUTING.md#log-copilot-chat) -->
   - [Completing an Extension](../CONTRIBUTING.md#completing-an-extension)
 - Stopping and Restarting
   - [Pausing your Work](../CONTRIBUTING.md#pausing-your-work)
@@ -39,13 +39,15 @@ The following are the main activities that you will need to do when working on t
 
 ### GitHub Copilot
 
-| Windows/Linux | Mac          | Action                        |
-| ------------- | ------------ | ----------------------------- |
-| `Alt + .`     | &#8997;`+ .` | Trigger inline suggestion     |
-| `Tab`         | `Tab`        | Accept inline suggestion      |
-| `Alt + ]`     | &#8997;`+ ]` | Next inline suggestion        |
-| `Alt + [`     | &#8997;`+ [` | Previous inline suggestion    |
-| `Alt + /`     | &#8997;`+ /` | Open Copilot Suggestions pane |
+| Windows/Linux    | Mac                   | Action                        |
+| ---------------- | --------------------- | ----------------------------- |
+| `Ctrl + Alt + I` | `Shift +`&#8984;`+ I` | Open Copilot chat             |
+| `Ctrl + .`       | &#8984;`+ .`          | Choose Copilot agent          |
+| `Alt + .`        | &#8997;`+ .`          | Trigger inline suggestion     |
+| `Tab`            | `Tab`                 | Accept inline suggestion      |
+| `Alt + ]`        | &#8997;`+ ]`          | Next inline suggestion        |
+| `Alt + [`        | &#8997;`+ [`          | Previous inline suggestion    |
+| `Alt + /`        | &#8997;`+ /`          | Open Copilot Suggestions pane |
 
 ### Browser
 
@@ -72,7 +74,22 @@ The following are the main activities that you will need to do when working on t
 | `git commit --allow-empty \`<br>`  -m "..." \`<br>`  --trailer "..."` | Add a missing [attribution trailer](./AttributionTrailers.md).  |
 | `git push origin <branch_name>`                                       | Push the branch named `<branch_name>` to your GitHub space.     |
 
+## Development Environment Commands
+
+| Command                                                | Action                           |
+| ------------------------------------------------------ | -------------------------------- |
+| `cd web-projects/flashword-vite`<br>`npm run dev`      | Run the Vite development server. |
+| `cd web-projects/flashword-vite`<br>`npx cypress open` | Launch the Cypress test runner.  |
+
 ## Miscellaneous
+
+### Cypress
+
+- [Cypress Reference](CypressReference.md)
+- [Official Cypress Documentation](https://docs.cypress.io/)
+  - [Assertions](https://docs.cypress.io/app/references/assertions)
+  - [Actionability](https://docs.cypress.io/app/core-concepts/interacting-with-elements#Actionability)
+  - [Commands](https://docs.cypress.io/api/commands)
 
 ### GitHub Copilot
 
